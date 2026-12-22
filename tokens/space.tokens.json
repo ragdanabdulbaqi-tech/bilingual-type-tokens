@@ -1,0 +1,24 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "space": {
+    "$type": "dimension",
+    "inline": {
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      }
+    },
+    "block": {
+      "$value": {
+        "value": 1,
+        "unit": "rem"
+      }
+    },
+    "stack": {
+      "$value": {
+        "value": 0.75,
+        "unit": "rem"
+      }
+    }
+  }
+}

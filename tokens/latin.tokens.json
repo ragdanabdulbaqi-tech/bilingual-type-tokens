@@ -1,0 +1,73 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "$value": [
+        "IBM Plex Sans",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": {
+        "$value": 400
+      },
+      "strong": {
+        "$value": 700,
+        "$description": "Headings and labels."
+      }
+    }
+  },
+  "type": {
+    "heading": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontSize": {
+          "value": 2,
+          "unit": "rem"
+        },
+        "fontWeight": "{font.weight.strong}",
+        "letterSpacing": {
+          "value": -0.02,
+          "unit": "rem"
+        },
+        "lineHeight": 1.15
+      }
+    },
+    "body": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontSize": {
+          "value": 1,
+          "unit": "rem"
+        },
+        "fontWeight": "{font.weight.regular}",
+        "letterSpacing": {
+          "value": 0,
+          "unit": "rem"
+        },
+        "lineHeight": 1.5
+      }
+    },
+    "label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontSize": {
+          "value": 0.8125,
+          "unit": "rem"
+        },
+        "fontWeight": "{font.weight.strong}",
+        "letterSpacing": {
+          "value": 0.04,
+          "unit": "rem"
+        },
+        "lineHeight": 1.35
+      }
+    }
+  }
+}

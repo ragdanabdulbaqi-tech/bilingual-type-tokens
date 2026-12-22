@@ -1,0 +1,41 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+  "name": "Bilingual type",
+  "version": "2025.10",
+  "sets": {
+    "space": {
+      "description": "Shared by every script. Named by flow (inline, block), never by left and right.",
+      "sources": [
+        {
+          "$ref": "space.tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "script": {
+      "description": "The writing system of the text, not its direction.",
+      "contexts": {
+        "latin": [
+          {
+            "$ref": "latin.tokens.json"
+          }
+        ],
+        "arabic": [
+          {
+            "$ref": "arabic.tokens.json"
+          }
+        ]
+      },
+      "default": "latin"
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/space"
+    },
+    {
+      "$ref": "#/modifiers/script"
+    }
+  ]
+}
